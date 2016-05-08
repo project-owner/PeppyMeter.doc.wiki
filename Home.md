@@ -11,7 +11,7 @@ Here are the key features of the program:
 - Written in Python.
 - Pygame library leveraged for UI purposes.
 - Can work with any media player which is capable to output PCM signal to the fifo/named pipe.
-- Supplies 10 default meters out of the box.
+- Supplies 9 default meters out of the box.
 - Allows to create your own meters.
 - Open-source. All source files are available on Github.
 - Provides different algorithms for processing PCM data.
