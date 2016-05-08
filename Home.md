@@ -10,6 +10,7 @@ for [Peppy Player](https://github.com/project-owner/Peppy.doc/wiki). With minor 
 Here are the key features of the program:
 - Written in Python.
 - Pygame library leveraged for UI purposes.
+- Fixed resolution 480x320 pixels.
 - Can work with any media player which is capable to output PCM signal to the fifo/named pipe.
 - Supplies 9 default meters out of the box.
 - Allows to create your own meters.
