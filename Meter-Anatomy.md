@@ -15,5 +15,5 @@ The meters can be divided by their functionality into the following groups group
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/circular.jpg|alt=circular]]
 </p>
 <p align="center">
-[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/angles.jpg|alt=angles]]
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/angles.png|alt=angles]]
 </p>
