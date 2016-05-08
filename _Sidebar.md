@@ -1,7 +1,7 @@
 # Contents
 * [Home](https://github.com/project-owner/PeppyMeter.doc/wiki/Home)
     * [Introduction](https://github.com/project-owner/PeppyMeter.doc/wiki/Home#introduction)
-    * [Key Features](https://github.com/project-owner/PeppyMeter.doc/wiki/Home#key features)
+    * [Key Features](https://github.com/project-owner/PeppyMeter.doc/wiki/Home#key-features)
 * [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Defaults)
 * [How It Works](https://github.com/project-owner/PeppyMeter.doc/wiki/How)
 * [Installation](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation)
