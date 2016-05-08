@@ -9,7 +9,7 @@
     * [Fifo](https://github.com/project-owner/PeppyMeter.doc/wiki/Fifo)
     * [Player](https://github.com/project-owner/PeppyMeter.doc/wiki/Player)
     * [PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki/MeterConfig)
-* [Start/Stop](https://github.com/project-owner/PeppyMeter.doc/wiki/Start)
+* [Start & Stop](https://github.com/project-owner/PeppyMeter.doc/wiki/Start & Stop)
 * [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Anatomy)
     * [Linear](https://github.com/project-owner/PeppyMeter.doc/wiki/Linear)
     * [Circular](https://github.com/project-owner/PeppyMeter.doc/wiki/Circular)
