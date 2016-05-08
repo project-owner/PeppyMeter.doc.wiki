@@ -5,8 +5,9 @@ The named pipe should be created by running the following command in terminal:
 ```
 > mkfifo /tmp/mpd.fifo
 ```
-The folder and fifo name can be different. Just make sure that if you use different name you define that name in two other places:
-1. mpd configuration file - config.txt
+The folder and fifo name can be different. Just make sure that if you use different name you should define that name in two other places:
+
+1. Player configuration file (mpd.conf in case of mpd player)
 2. PeppyMeter configuration file meters.txt (property 'pipe.name')
 
 ###Player
@@ -24,11 +25,12 @@ The 'path' property should be the same as fifo created in the previous step. The
 ###PeppyMeter
 PeppyMeter functionality can be modified by changing settings in the configuration file - meters.txt. 
 This file is located in PeppyMeter root folder. It has three major sections:
+
 1. Current
 2. Data Source
 3. Meters
 
-Current Section.
+####Current Section.
 
 Here are the default properties in the current section:
 ```
@@ -56,7 +58,7 @@ The time interval when random meter replaces the current one is defined in the p
 
 You can see how each default meter looks like in the next section.
 
-Data Source.
+####Data Source.
 
 The data source section of the configuration file has the following properties:
 ```
