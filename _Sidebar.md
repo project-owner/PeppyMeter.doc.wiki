@@ -17,4 +17,4 @@
     * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Type)
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/PrepareImages)
     * [Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Tuning)
-* [Meter Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/MeterTuning)
+* [Meter Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Tuning)
