@@ -3,7 +3,7 @@
     * [Introduction](https://github.com/project-owner/PeppyMeter.doc/wiki/Home#introduction)
     * [Key Features](https://github.com/project-owner/PeppyMeter.doc/wiki/Home#key-features)
 * [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Defaults)
-* [How It Works](https://github.com/project-owner/PeppyMeter.doc/wiki/How)
+* [How It Works](https://github.com/project-owner/PeppyMeter.doc/wiki/How It Works)
 * [Installation](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation)
 * [Configuration](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration)
     * [Fifo](https://github.com/project-owner/PeppyMeter.doc/wiki/Fifo)
