@@ -14,7 +14,6 @@
     * [Linear](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Anatomy#linear)
     * [Circular](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Anatomy#circular)
 * [Adding Your Own Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter)
-    * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#chhose meter type)
+    * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#choose meter type)
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#prepare images)
-    * [Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#tuning)
 * [Meter Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Tuning)
