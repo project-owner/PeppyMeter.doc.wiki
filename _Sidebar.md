@@ -10,7 +10,7 @@
     * [Player](https://github.com/project-owner/PeppyMeter.doc/wiki/Player)
     * [PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki/MeterConfig)
 * [Start & Stop](https://github.com/project-owner/PeppyMeter.doc/wiki/Start & Stop)
-* [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Anatomy)
+* [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Anatomy)
     * [Linear](https://github.com/project-owner/PeppyMeter.doc/wiki/Linear)
     * [Circular](https://github.com/project-owner/PeppyMeter.doc/wiki/Circular)
 * [Adding Your Own Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding)
