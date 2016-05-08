@@ -16,11 +16,11 @@ There is a separate thread in PeppyMeter which retrieves PCM data from the named
 
 Three different algorithms can be specified in the configuration file to convert PCM data into volume level:
 
-1. **New**. This is default algorithm specified in the configuration file. It defines volume level by scaling received PCM signal value into range 0-100. In this case meter behaves as Peak-to-Peak-Meter.
-2. **Logarithm**. This algorithm is using the following formula to convert PCM data into volume level in logarithmic scale: 20*log10(P/N), where P - previous PCM value, N - new PCM value.
-3. **Average**. This algorithm calculates volume level as average between previous and new values: (P + N)/2
+1. **New**. This is default algorithm specified in the configuration file. It defines volume level by scaling received PCM signal value into volume level in range 0-100. In this case meter behaves as Peak-to-Peak-Meter.
+2. **Logarithm**. This algorithm is using the following formula to convert PCM data into volume level in logarithmic scale: **20*log10(P/N)**, where **P** - previous PCM value, **N** - new PCM value.
+3. **Average**. This algorithm calculates volume level as average between previous and new values: **(P + N)/2**
 
-There are also two algorithms used to convert stereo signal to mono.
+There are also two algorithms used to convert stereo signal volume levels to mono volume level.
 
-1. **Average**. This is default algorithm. It creates the value by calculating average between two channels: (L + R)/2, where L- PCM value of the left channel, R - PCM value of the right channel.
-2. **Maximum**. To create mono volume level this algorithm picks up the maximum value from the left and right channels.
+1. **Average**. This is default algorithm. It creates the value by calculating average between two channels: **(L + R)/2**, where **L**- PCM value of the left channel, **R** - PCM value of the right channel.
+2. **Maximum**. To create mono volume level this algorithm picks up the maximum value between the left and right channels.
