@@ -13,7 +13,7 @@ Here are the key features of the program:
 - Fixed resolution 480x320 pixels.
 - Can work with any media player which is capable to output PCM signal to the fifo/named pipe.
 - Supplies 9 default meters out of the box.
-- Allows to create your own meters.
-- Open-source. All source files are available on Github.
+- Allows to add your own meters.
+- Open-source. All source files are available on [Github](https://github.com/project-owner/PeppyMeter).
 - Provides different algorithms for processing PCM data.
 - Several data sources are available for testing and tuning purposes.
