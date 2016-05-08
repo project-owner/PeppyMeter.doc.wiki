@@ -72,12 +72,16 @@ pipe.name = /tmp/mpd.fifo
 pipe.size = 4096
 ```
 The first property 'type' defines the data source type. There are 5 different data source types:
+
 1. pipe - named pipe/fifo data source. This is default data source. The name and size of the data type can be defined using another properties: pipe.name and pipe.size
 2. constant - provides the fixed volume value which can be defined in another property - constant.current. This data source is very useful for meters' calibrating/tuning. There is no need to switch on audio player in this case. The data will come from the internal generator.
 3. noise - generates random volume values. This data source is useful for checking the behaviour of the user-defined meters.
 4. sine - generates signal in a form of sine waveform. It can be used for testing purposes. 
 5. triangle - generates volume values distributed over time in a form of triangle.
-ds.png
+
+<p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/ds.png|alt=ds]]
+</p>
 
 The property polling.interval defines how often PeppyMeter retrieves data from the named pipe. The default value is 10 milliseconds. This is pretty reasonable value and probably should never be changed.
 
