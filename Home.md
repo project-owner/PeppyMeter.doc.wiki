@@ -16,4 +16,4 @@ Here are the key features of the program:
 - Allows to add your own meters.
 - Open-source. All source files are available on [Github](https://github.com/project-owner/PeppyMeter).
 - Provides different algorithms for processing PCM data.
-- Several data sources are available for testing and tuning purposes.
+- Several data sources are available for testing and tuning.
