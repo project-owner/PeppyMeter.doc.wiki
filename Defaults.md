@@ -1,3 +1,5 @@
+There are 9 default meters available out of the box. Number ten is the meter which randomly displays one of the nine meters.
+
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/bar.jpg|alt=bar]]
 </p>
