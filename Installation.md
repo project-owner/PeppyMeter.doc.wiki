@@ -1,4 +1,4 @@
-The following commands should be executed in terminal to install PeppyMeter:
+The following commands should be executed in terminal to install PeppyMeter (assuming Raspbian OS):
 ```
 > cd /home/pi
 > mkdir PeppyMeter
@@ -6,7 +6,7 @@ The following commands should be executed in terminal to install PeppyMeter:
 > git init
 > git pull https://github.com/project-owner/PeppyMeter.git
 ```
-Pygame library is the only dependency of PeppyMeter. This library is pre-installed on Raspbian OS. For any other platform it should be installed before running PeppyMeter. To check if Pygame is installed on your machine start Python interpreter and run the following command:
+Pygame library is the only dependency of PeppyMeter. This library is per-installed on Raspbian OS. For any other platform it should be installed before running PeppyMeter. To check if Pygame is installed on your machine start Python interpreter and run the following command:
 ```
 > import pygame
 ```
