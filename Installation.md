@@ -11,3 +11,5 @@ Pygame library is the only dependency of PeppyMeter. This library is pre-install
 > import pygame
 ```
 If you don't see any import exceptions that means that Pygame is installed on your machine. If you see exception you have to download and install Pygame from their web site: http://www.pygame.org/download.shtml
+
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/How It Works) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration)
