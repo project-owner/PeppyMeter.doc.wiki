@@ -15,4 +15,23 @@ Next step is to prepare all necessary images. This step usually takes the most t
 It's highly recommended to analyze the images for one of the default meters before creating your own. The indicator and foreground images have transparent and semi-transparent areas. The foreground image is optional. Some meters don't use it.
 
 ###Tuning
-
+To adjust start/stop positions of the linear meter indicators or circular meter needles it's recommended to use data sources other than the default pipe data source. For example to adjust the initial/start angle and x/y coordinates of the needle the data source can be set to the constant and volume level set to 0 in the meter.txt file:
+```
+[data.source]
+type = constant
+...
+volume.constant = 0
+```
+To adjust the stop angle the value can changed to 100:
+```
+[data.source]
+type = constant
+...
+volume.constant = 100
+```
+Before switching to the default data source '**pipe**' it's recommended to check the animation speed. It can vary depending on the CPU and other resources of the machine where PeppyMeter is running. To check the animation speed the '**noise**' data source can be used:
+```
+[data.source]
+type = noise
+```
+To modify the animation speed two parameters can be changed - '**ui.refresh.period**' and '**steps.per.degree**'. The minimum value for the later is 1. The minimum value for the former is 0.001 (1 millisecond).
