@@ -66,6 +66,8 @@ Next images show the meaning of the coordinate and size properties for circular 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/circular.jpg|alt=circular]]
 </p>
+
+Rotating images with anti-aliasing is very expensive operation on low resources machines especially when large image should be rotated. This is so resource hungry operation in Pygame that using real-time rotations with milliseconds interval was problematic on Raspberry Pi 2. That's why a well-known workaround was in use. All necessary sprites were rotated in advance and then displayed as regular static images.
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/angles.png|alt=angles]]
 </p>
