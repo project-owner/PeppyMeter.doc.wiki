@@ -17,7 +17,7 @@ There is a separate thread in PeppyMeter which retrieves PCM data from the named
 Three different algorithms can be specified in the configuration file to convert PCM data into volume level:
 
 1. **New**. This is default algorithm specified in the configuration file. It defines volume level by scaling received PCM signal value into volume level in range 0-100. In this case meter behaves as Peak-to-Peak-Meter.
-2. **Logarithm**. This algorithm is using the following formula to convert PCM data into volume level in logarithmic scale: **20*log10(P/N)**, where **P** - previous PCM value, **N** - new PCM value.
+2. **Logarithm**. This algorithm is using the following formula to convert PCM data into volume level in logarithmic scale: **20*log10(N/P)**, where **P** - previous PCM value, **N** - new PCM value.
 3. **Average**. This algorithm calculates volume level as average between previous and new values: **(P + N)/2**
 
 There are also two algorithms used to convert stereo signal volume levels to mono volume level.
