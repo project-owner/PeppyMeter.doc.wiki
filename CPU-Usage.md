@@ -5,3 +5,5 @@ The Circular Mono meters ([blue](https://github.com/project-owner/PeppyMeter.doc
 The Circular Stereo meters ([vintage](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#vintage), [grunge](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#grunge), [compass](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#compass)) consume about **60%** of CPU. That's because UI update area is two times bigger comparing to the circular mono meter.
 
 The CPU consumption of the circular meters can be changed by adjusting such configuration parameters as '**ui.refresh.period**' and '**steps.per.degree**'.
+
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Start & Stop)
