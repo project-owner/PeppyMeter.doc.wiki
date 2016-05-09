@@ -24,7 +24,7 @@
     * [Compass](https://github.com/project-owner/PeppyMeter.doc/wiki/Default Meters#compass)
     * [Random](https://github.com/project-owner/PeppyMeter.doc/wiki/Default Meters#random)
 * [Adding Your Own Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
-    * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter/choose-meter-type)
+    * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#choose-meter-type)
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#prepare-images)
     * [Configure Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#configure-meter)
     * [Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#tuning)
