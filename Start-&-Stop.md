@@ -11,3 +11,5 @@ The meter UI still will be displayed but it will always show volume level '0'. I
 If everyting is OK you should be able to see UI with the animated meter reflecting the changing volume level.
 
 To stop the PeppyMeter either press Ctrl-C on the keyboard or close the window where program is running.
+
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/CPU Usage)
