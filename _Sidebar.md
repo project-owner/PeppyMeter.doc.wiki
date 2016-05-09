@@ -28,3 +28,4 @@
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#prepare images)
     * [Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding Your Own Meter#tuning)
 * [Start & Stop](https://github.com/project-owner/PeppyMeter.doc/wiki/Start & Stop)
+* [CPU Usage](https://github.com/project-owner/PeppyMeter.doc/wiki/CPU Usage)
