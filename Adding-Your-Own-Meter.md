@@ -26,7 +26,7 @@ type = constant
 ...
 volume.constant = 0
 ```
-To adjust the stop angle the value can changed to 100:
+To adjust the stop angle the value can be changed to 100:
 ```
 [data.source]
 type = constant
