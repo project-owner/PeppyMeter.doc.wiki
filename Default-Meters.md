@@ -202,7 +202,7 @@ This is the default meter specified in the 'current' section of the configuratio
 meter = random
 random.meter.interval = 30
 ```
-The second property (random.meter.interval) defines in seconds how often random meter changes one meter for another.
+The second property (random.meter.interval) defines in seconds how often random meter changes one meter by another.
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/random.jpg|alt=random]]
 </p>
