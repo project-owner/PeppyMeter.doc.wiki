@@ -24,3 +24,5 @@ There are also two algorithms used to convert stereo signal volume levels to mon
 
 1. **Average**. This is default algorithm. It creates the value by calculating average between two channels: **(L + R)/2**, where **L**- PCM value of the left channel, **R** - PCM value of the right channel.
 2. **Maximum**. To create mono volume level this algorithm picks up the maximum value between the left and right channels.
+
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Home) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation)
