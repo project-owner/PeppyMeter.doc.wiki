@@ -16,10 +16,10 @@ Next step is to prepare all necessary images. This step usually takes the most t
 It's highly recommended to analyze the images for one of the default meters before creating your own. The indicator and foreground images have transparent and semi-transparent areas. The foreground image is optional. Some meters don't use it.
 
 ### Configure Meter
-This step assumes adding the definition of new meter to the configuration file **meter.txt**.  The best way to learn how to do that is to analyze the configuration of one of the existing default meters. The chapter [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter%20Anatomy) explains the meaning of all configuration settings.
+This step assumes adding the definition of new meter to the configuration file **meters.txt**.  The best way to learn how to do that is to analyze the configuration of one of the existing default meters. The chapter [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter%20Anatomy) explains the meaning of all configuration settings.
 
 ###Tuning
-To adjust start/stop positions of the linear meter indicators or circular meter needles it's recommended to use data sources other than the default pipe data source. For example to adjust the initial/start angle and x/y coordinates of the needle the data source can be set to the constant and volume level set to 0 in the meter.txt file:
+To adjust start/stop positions of the linear meter indicators or circular meter needles it's recommended to use data sources other than the default pipe data source. For example to adjust the initial/start angle and x/y coordinates of the needle the data source can be set to the constant and volume level set to 0 in the meters.txt file:
 ```
 [data.source]
 type = constant
