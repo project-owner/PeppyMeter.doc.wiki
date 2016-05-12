@@ -2,7 +2,7 @@ In order to make Audio Player and PeppyMeter work together the following steps s
 
 1. **Create Named Pipe**.
 2. **Configure Audio Player**.
-3. **Configure PeppyPlayer**.
+3. **Configure PeppyMeter**.
 
 ###Create Named Pipe
 The named pipe should be created by running the following command in the terminal:
