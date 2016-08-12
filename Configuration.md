@@ -25,7 +25,7 @@ prw-r--r-- 1 pi pi 0 May  8 16:38 /home/pi/mpd.fifo
 ```
 The character 'p' indicates that this is not the regular file but the named pipe. If the fifo was not created the following message will be displayed:
 ```
-ls: cannot access /tmp/mpd.fifo: No such file or directory
+ls: cannot access /home/pi/mpd.fifo: No such file or directory
 ```
 
 ###Configure Audio Player
