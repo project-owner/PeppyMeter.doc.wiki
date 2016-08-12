@@ -5,9 +5,10 @@ In order to make Audio Player and PeppyMeter work together the following steps s
 3. **Configure PeppyMeter**.
 
 ###Create Named Pipe
-The named pipe should be created by running the following command in the terminal:
+The named pipe should be created by running the following commands in the terminal:
 ```
-> mkfifo /tmp/mpd.fifo
+> mkfifo /home/pi/mpd.fifo
+> chmod 666 /home/pi/mpd.fifo
 ```
 The folder and fifo name can be different. Just make sure that if you use different name you should define that name in two other places:
 
@@ -16,11 +17,11 @@ The folder and fifo name can be different. Just make sure that if you use differ
 
 To make sure that fifo was created successfully run the following command in the terminal:
 ```
-> ls -l /tmp/mpd.fifo
+> ls -l /home/pi/mpd.fifo
 ```
 If the fifo was successfully created you should see the following output:
 ```
-prw-r--r-- 1 pi pi 0 May  8 16:38 /tmp/mpd.fifo
+prw-r--r-- 1 pi pi 0 May  8 16:38 /home/pi/mpd.fifo
 ```
 The character 'p' indicates that this is not the regular file but the named pipe. If the fifo was not created the following message will be displayed:
 ```
@@ -33,7 +34,7 @@ In order to make mpd player output PCM data to fifo the following section should
 audio_output {
   type   "fifo"
   name   "fifo"
-  path   "/tmp/mpd.fifo"
+  path   "/home/pi/mpd.fifo"
   format "44100:16:2"
 }
 ```
@@ -85,7 +86,7 @@ polling.interval = 0.01
 constant.current = 50.0
 level.min = 0
 level.max = 100.0
-pipe.name = /tmp/mpd.fifo
+pipe.name = /home/pi/mpd.fifo
 pipe.size = 4096
 ```
 The first property '**type**' defines the data source type. There are 6 different data source types:
