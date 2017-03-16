@@ -6,4 +6,4 @@ The Circular Stereo meters ([vintage](https://github.com/project-owner/PeppyMete
 
 The CPU consumption of the circular meters can be changed by adjusting such configuration parameters as '**ui.refresh.period**' and '**steps.per.degree**'.
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Start & Stop)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Start-&-Stop)
