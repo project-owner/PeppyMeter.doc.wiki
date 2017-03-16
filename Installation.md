@@ -17,4 +17,4 @@ PeppyMeter was written using Python syntax of version 3. But the default Python 
 sudo ln -s -f /usr/bin/python3.4 /usr/bin/python
 ```
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/How It Works) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/How-It-Works) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration)
