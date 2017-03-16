@@ -1,6 +1,6 @@
 There are 9 default meters available in PeppyMeter out of the box. The meter number ten is the meter called 'random'. It randomly displays one of the nine meters. The rotation interval between random meters can be specified as one of the configuration parameters (random.meter.interval).
 
-###Bar
+### Bar
 This is the linear stereo meter. It has the following configuration in the meters.txt:
 ```
 [bar]
@@ -23,7 +23,7 @@ step.width.overload = 25
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/bar.jpg|alt=bar]]
 </p>
 
-###Blue
+### Blue
 This is the circular mono meter having the following configuration:
 ```
 [blue]
@@ -43,7 +43,7 @@ mono.origin.y = 380
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/blue.jpg|alt=blue]]
 </p>
 
-###Vintage
+### Vintage
 This is the circular stereo meter with the following configuration:
 ```
 [vintage]
@@ -66,7 +66,7 @@ right.origin.y = 217
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/vintage.jpg|alt=vintage]]
 </p>
 
-###Dash
+### Dash
 This is the linear stereo meter which has the following configuration:
 ```
 [dash]
@@ -88,7 +88,7 @@ step.width.overload = 34
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/dash.jpg|alt=dash]]
 </p>
 
-###Gas
+### Gas
 This is the linear stereo meter with the following configuration:
 ```
 [gas]
@@ -108,7 +108,7 @@ step.width.regular = 6
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/gas.jpg|alt=gas]]
 </p>
 
-###Rainbow
+### Rainbow
 This is the circular mono meter having the following configuration:
 ```
 [rainbow]
@@ -128,7 +128,7 @@ mono.origin.y = 364
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/rainbow.jpg|alt=rainbow]]
 </p>
 
-###Grunge
+### Grunge
 This is the circular stereo meter which has the following configuration:
 ```
 [grunge]
@@ -151,7 +151,7 @@ right.origin.y = 195
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/grunge.jpg|alt=grunge]]
 </p>
 
-###Royal
+### Royal
 This is the circular mono meter. It has the following configuration:
 ```
 [royal]
@@ -172,7 +172,7 @@ mono.origin.y = 243
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/royal.jpg|alt=royal]]
 </p>
 
-###Compass
+### Compass
 This is the circular stereo meter with the following configuration:
 ```
 [compass]
@@ -195,7 +195,7 @@ right.origin.y = 162
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/compass.jpg|alt=compass]]
 </p>
 
-###Random
+### Random
 This is the default meter specified in the 'current' section of the configuration file:
 ```
 [current]
