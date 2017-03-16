@@ -4,7 +4,7 @@ In order to make Audio Player and PeppyMeter work together the following steps s
 2. **Configure Audio Player**.
 3. **Configure PeppyMeter**.
 
-###Create Named Pipe
+### Create Named Pipe
 The named pipe should be created by running the following commands in the terminal:
 ```
 > mkfifo /home/pi/mpd.fifo
@@ -28,7 +28,7 @@ The character 'p' indicates that this is not the regular file but the named pipe
 ls: cannot access /home/pi/mpd.fifo: No such file or directory
 ```
 
-###Configure Audio Player
+### Configure Audio Player
 In order to make mpd player output PCM data to fifo the following section should be added to the mpd.conf file:
 ```
 audio_output {
@@ -40,7 +40,7 @@ audio_output {
 ```
 The 'path' property should be the same as fifo created in the previous step. The 'format' section ensures that player will place uniform PCM data in fifo even if the input audio signal is in different format.
 
-###Configure PeppyMeter
+### Configure PeppyMeter
 PeppyMeter functionality can be modified by changing properties in the configuration file - meters.txt. 
 This file is located in PeppyMeter root folder. It has three major sections:
 
@@ -48,7 +48,7 @@ This file is located in PeppyMeter root folder. It has three major sections:
 2. **Data Source**. The properties in this section define the data source settings. Can be modified by user.
 3. **Meters**. These sections specify properties for default meters. They should not be changed by user. The content of these sections will be described in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter.
 
-####Current.
+#### Current.
 
 Here are the default properties in the current section:
 ```
@@ -76,7 +76,7 @@ The time interval when random meter replaces the current one is defined in the p
 
 You can see how each default meter looks like in in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
 
-####Data Source.
+#### Data Source.
 
 The data source section of the configuration file has the following properties:
 ```
