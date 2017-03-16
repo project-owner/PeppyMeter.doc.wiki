@@ -1,10 +1,10 @@
-###Meter Type
+### Meter Type
 All meters in PeppyMeter can be divided by their functionality into the following types:
 - **Linear Stereo**. The meters in this group ([bar](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#bar), [dash](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#dash), [gas](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#gas)) show volume level for stereo signal using the linear scale.
 - **Circular Mono**. The meters in this group ([blue](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#blue), [rainbow](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#rainbow), [royal](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#royal)) merge stereo signal into mono signal and show volume level using the circular scale.
 - **Circular Stereo**. The meters in this group ([vintage](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#vintage), [grunge](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#grunge), [compass](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#compass)) display volume level using the circular scale for each channel.
 
-###Linear Meters
+### Linear Meters
 Let's use '[**bar**](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#bar)' meter to demonstrate the configuration settings of the linear meters. Here is the excerpt from the configuration file **meters.txt** showing the properties of the '**bar**' meter:
 ```
 [bar]
@@ -39,7 +39,7 @@ The following image explains the meaning of the coordinate and size properties:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/linear.jpg|alt=linear]]
 </p>
 
-###Circular Meters
+### Circular Meters
 Let's use '[**vintage**](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#vintage)' meter to demonstrate the configuration settings of the circular meters. Here is the excerpt from the configuration file **meters.txt** showing the properties of the '**vintage**' meter:
 ```
 [vintage]
