@@ -110,4 +110,4 @@ The properties **level.min** and **level.max** define the minimum and maximum bo
 
 The properties in the sections '**current**' and '**data.source**' are the only ones which might be updated by the user. The remaining sections define the default meter configuration and should not be changed. Their structure and meaning of each property will be described in [Adding Your Own Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding%20Your%20Own%20Meter) chapter.
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter Anatomy)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter-Anatomy)
