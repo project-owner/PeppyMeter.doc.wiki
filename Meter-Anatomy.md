@@ -72,4 +72,4 @@ Rotating images with anti-aliasing is very expensive operation on low resources 
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/angles.png|alt=angles]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Default Meters)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Default-Meters)
