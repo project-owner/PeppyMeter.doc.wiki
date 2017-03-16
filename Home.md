@@ -6,7 +6,7 @@ for [Peppy Player](https://github.com/project-owner/Peppy.doc/wiki). With minor 
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meters.jpg|alt=meters]]
 </p>
 
-###Key Features
+### Key Features
 Here are the key features of the program:
 - Written in Python.
 - Pygame library leveraged for UI purposes.
