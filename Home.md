@@ -18,4 +18,4 @@ Here are the key features of the program:
 - Provides different algorithms for processing PCM data.
 - Several data sources are available for testing and tuning.
 
-[Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/How It works)
+[Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/How-It-works)
