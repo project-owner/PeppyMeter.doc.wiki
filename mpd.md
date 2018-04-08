@@ -4,7 +4,7 @@ In order to make mpd player output PCM data to fifo the following section should
 audio_output {
   type   "fifo"
   name   "fifo"
-  path   "/home/pi/mpd.fifo"
+  path   "/home/pi/my.fifo"
   format "44100:16:2"
 }
 ```
@@ -12,8 +12,8 @@ audio_output {
 The **path** property should point to the existing **fifo** which can be created using the following command:
 
 ```
-> mkfifo /home/pi/mpd.fifo
-> chmod 666 /home/pi/mpd.fifo
+> mkfifo /home/pi/my.fifo
+> chmod 666 /home/pi/my.fifo
 ```
 
 The **format** property ensures that player will send uniform PCM data to the **fifo** even if the input audio signal is in different format.
