@@ -19,4 +19,15 @@ and define 50% for the Digital volume using arrow up/down keys on the keyboard:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/am50.png|50]]
 </p>
 
+The following table shows **PeppyMeter** features available for different audio players.
+
+| Feature   | mpd   | mplayer  | vlc   |
+|:----------|:-----|:--------|:------|
+| Configuration File | mpd.conf | .asoundrc | .asoundrc |
+| Start Order | Any  | PeppyMeter, mplayer | PeppyMeter, vlc |
+| PeppyMeter Volume Level  | No dependency | Depends on **mplayer** volume lavel | Depends on **vlc** volume lavel |
+| Volume correction * | 2.5   | 35.0   | 4.0  |
+
+*Volume correction value can be defined in configuration file **config.txt** using properties **adjust.mpd**, **adjust.mplayer** and **adjust.vlc**.
+
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Default-Meters) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/mpd)
