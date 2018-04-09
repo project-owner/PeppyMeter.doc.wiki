@@ -32,7 +32,7 @@ The following image shows the POC assembling process.
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/i2c-3.jpg|alt=i2c-3]]
 </p>
 
-The POC in action will be shown in the next image:
+The next image shows POC in action:
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/i2c-4.jpg|alt=i2c-4]]
