@@ -9,7 +9,7 @@ pcm.!default {
 }
 ```
 
-The fifo can be created using the following command:
+The fifo can be created using the following commands:
 
 ```
 > mkfifo /home/pi/my.fifo
@@ -22,10 +22,10 @@ To make **mplayer** use the device defined in file **/home/pi/.asoundrc** the fo
 ```
 mplayer -ao alsa:device=default
 ```
-Any other **mplayer** parameters can be defined if required.
+Any other **mplayer** parameters can be defined on this line if required.
 
-There is strict startup order - **PeppyMeter** should be started first. **mplayer** will crash if there is no **PeppyMeter** running/reading fifo. 
+There is a strict startup order - **PeppyMeter** should be started first. **mplayer** will crash if there is no **PeppyMeter** running/reading fifo. 
 
-The volume level of the signal in fifo depends on **mplayer** volume level. The maximum system volume level can be defined the same way as for **mpd** using either **amixer** or **alsamixer** depending on the amplifier which is in use.
+The volume level of the signal in fifo depends on **mplayer** volume level.
 
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/vlc)
