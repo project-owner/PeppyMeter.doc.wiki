@@ -1,8 +1,8 @@
 **PeppyMeter** can output audio signal received from **fifo/pipe** to the following devices:
 
-* [Display](https://github.com/project-owner/Peppy.doc/wiki/Display)
-* [Serial Device](https://github.com/project-owner/Peppy.doc/wiki/Serial-Device)
-* [I2C Device](https://github.com/project-owner/Peppy.doc/wiki/I2C-Device)
+* [Display](https://github.com/project-owner/PeppyMeter.doc/wiki/Display)
+* [Serial Device](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Device)
+* [I2C Device](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-Device)
 
 To enable output to these devices the corresponding property should be specified in the configuration file **config.txt**:
 ```
