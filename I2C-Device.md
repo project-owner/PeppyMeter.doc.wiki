@@ -1,4 +1,4 @@
-The following example shows the Proof of Concept (POC) for hardware I2c VU Meter. Here is the POC Schematics showing I2C device connected to Raspberry Pi, receiving signal from **PeppyMeter** and displaying volume level using green/yellow/red LEDs.
+The following example shows the Proof of Concept (POC) for hardware I2c VU Meter. Here is the POC Schematics showing connections between all components comprising I2C VU Meter.
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/i2c-1.png|alt=i2c-1]]
