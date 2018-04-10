@@ -28,7 +28,7 @@ l053r046
 ```
 The number following **'l'** character defines volume level for the left channel in decimal format. The number following **'r'** character defines the volume level for the right channel in decimal format.
 
-The default value for the maximum volume level is 100.0. That can be changed by modifying property **volume.max** in the configuration file **config.txt**:
+Three decimal digits were reserved for the volume level as the maximum volume level is customizable value. The default value for the maximum volume level is 100.0. That can be changed by modifying property **volume.max** in the configuration file **config.txt**:
 
 ```
 volume.max = 100.0
