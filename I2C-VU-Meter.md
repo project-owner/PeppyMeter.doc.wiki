@@ -38,4 +38,4 @@ The next image shows POC in action:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/i2c-4.jpg|alt=i2c-4]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Device) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
