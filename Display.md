@@ -10,4 +10,4 @@ The following screenshot shows **PeppyMeter** graphical interface displayed in V
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/vnc.jpg|alt=vnc]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Outputs) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Device)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Outputs) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter)
