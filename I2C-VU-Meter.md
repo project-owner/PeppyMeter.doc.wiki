@@ -38,4 +38,20 @@ The next image shows POC in action:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/i2c-4.jpg|alt=i2c-4]]
 </p>
 
+I2C VU Meter can be configured using the following parameters in file **config.txt**:
+
+```
+[i2c.interface]
+port = 1
+left.channel.address = 0x21
+right.channel.address = 0x20
+output.size = 10
+update.period = 0.1
+```
+* **port** - I2C port in Raspberry Pi.
+* **left.channel.address** - I2C address for the left channel in hexadecimal format.
+* **right.channel.address** - I2C address for the right channel in hexadecimal format.
+* **output.size** - number of bits per channel transferred to the I2C VU Meter.
+* **update.period** - defines in seconds how often PeppyMeter will send signal to I2C VU Meter.
+
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
