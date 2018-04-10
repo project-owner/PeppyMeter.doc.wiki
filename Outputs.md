@@ -1,8 +1,8 @@
-**PeppyMeter** can output audio signal received from **fifo/pipe** to the following devices:
+**PeppyMeter** can output VU Meter signal to the following devices:
 
-* [Display](https://github.com/project-owner/PeppyMeter.doc/wiki/Display)
-* [Serial Device](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Device)
-* [I2C Device](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-Device)
+* [Display. Graphical Interface.](https://github.com/project-owner/PeppyMeter.doc/wiki/Display)
+* [Serial VU Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-VU-Meter)
+* [I2C VU Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-VU-Meter)
 
 To enable output to these devices the corresponding property should be specified in the configuration file **config.txt**:
 ```
