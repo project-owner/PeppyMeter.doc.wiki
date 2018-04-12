@@ -1,5 +1,5 @@
 <p align="center">
-[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/serial.png|alt=serial]]
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/serial.jpg|alt=serial]]
 </p>
 
 Serial VU Meter can be configured using the following parameters in file **config.txt**:
