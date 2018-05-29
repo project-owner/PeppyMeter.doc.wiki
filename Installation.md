@@ -1,4 +1,4 @@
-The following commands should be executed in terminal to install PeppyMeter (assuming Raspbian OS and current folder /home/pi):
+The following command should be executed in terminal to install PeppyMeter (assuming Raspbian OS and current folder /home/pi):
 ```
 > git clone https://github.com/project-owner/PeppyMeter.git
 ```
