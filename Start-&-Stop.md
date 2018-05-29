@@ -1,6 +1,6 @@
 To start PeppyMeter run the following command in the terminal:
 ```
-> python peppymeter.py
+> python3 peppymeter.py
 ```
 If the current data source is 'pipe' and because of any reason the program cannot connect to the named pipe the following message will be printed out to the standard output:
 ```
