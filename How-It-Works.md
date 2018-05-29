@@ -1,6 +1,8 @@
 There are several ways to make inter-process communication. One of the easiest ways is a named pipe. This type of pipe is very similar to the anonymous pipe. The main difference is the file descriptor. That descriptor allows to get the reference to the particular named pipe. Even though the named pipe has a file descriptor it doesn't use a file system for communication. It's using memory buffer instead. This is especially useful on the platforms where file system is based on a flash memory with a finite number of the read-write cycles (e.g. Raspberry Pi). 
 
-PeppyMeter leverages named pipes for receiving audio signal from the audio player. That requires that the software audio player should be able to output signal to the named pipe. Right now PeppyMeter supports only mpd player. The communication over named pipe doesn't need any additional library. That makes PeppyMeter a simple and slim application.
+PeppyMeter leverages named pipes for receiving audio signal from the audio player. The communication over named pipe doesn't need any additional library. That makes PeppyMeter a simple and slim application. There are two ways to make media players (e.g. MPD, VLC or MPLAYER) to output signal to a named pipe/fifo. Each method will be described in the Configuration chapter.
+1. Player's native pipe support. MPD player is the example of the player which provides fifo support out-of-the-box.
+2. ALSA File plugin. Using this plugin and specifying pipe name instead of file name it's possible to redirect media players output to the specified pipe.
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/how.jpg|alt=how]]
