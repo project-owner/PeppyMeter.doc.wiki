@@ -4,7 +4,7 @@ In order to make **mplayer** output PCM data to fifo/named pipe and sound card t
 pcm.!default {
     type file
     slave.pcm "hw:0,0"
-    file /home/pi/my.fifo
+    file /home/pi/myfifo
     format raw
 }
 ```
@@ -12,8 +12,8 @@ pcm.!default {
 The fifo can be created using the following commands:
 
 ```
-> mkfifo /home/pi/my.fifo
-> chmod 666 /home/pi/my.fifo
+> mkfifo /home/pi/myfifo
+> chmod 666 /home/pi/myfifo
 ```
 
 The **format** property ensures that player will send raw PCM data to the **fifo**.
