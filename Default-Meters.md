@@ -207,4 +207,4 @@ The second property (random.meter.interval) defines in seconds how often random 
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/random.jpg|alt=random]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter-Anatomy) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter-Anatomy) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Inputs)
