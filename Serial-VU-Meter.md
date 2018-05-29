@@ -1,3 +1,5 @@
+Here is example of the Serial PeppyMeter output implemented by Tobias (nixiepeppyATgmail.com.)
+
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/serial.jpg|alt=serial]]
 </p>
