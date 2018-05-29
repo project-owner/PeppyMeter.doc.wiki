@@ -11,7 +11,7 @@ Here are the key features of the program:
 - Written in Python.
 - Pygame library leveraged for UI purposes.
 - UI is avaiable in two fixed resolutions 480x320 and 320x240 pixels.
-- The input for the program is the PCM signal from the named pipe. That signal can be provided by media player which is capable to output PCM signal to the fifo/named pipe or through ALSA File plugin.
+- The input for the program is the PCM signal from the named pipe. That signal can be provided by media player which is capable either to output PCM signal to the fifo/named pipe directly (e.g. mpd) or through ALSA File plugin.
 - Supplies 9 default meters out of the box.
 - Allows to add your own meters.
 - Open-source. All source files are available on [Github](https://github.com/project-owner/PeppyMeter).
