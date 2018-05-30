@@ -95,9 +95,9 @@ adjust.mplayer = 4.0
 ```
 The first property '**type**' defines the data source type. There are 6 different data source types:
 
-1. **pipe** - named pipe/fifo data source. This is the default data source. The name and size of the pipe can be defined using another properties in this section: **pipe.name** and **pipe.size**
+1. **pipe** - named pipe/fifo data source. The name and size of the pipe can be defined using another properties in this section: **pipe.name** and **pipe.size**
 2. **constant** - provides the fixed volume value which can be defined in another property of this section - **constant.current**. This data source is very useful for meters' calibration/tuning. There is no need to switch on audio player in this case. The data will be generated internally.
-3. **noise** - generates random volume values. This data source is useful for checking the behavior of the user-defined meters.
+3. **noise** - generates random volume values. This is the default data source. This data source is useful for checking the behavior of the user-defined meters.
 4. **saw** - generates volume values as the saw waveform.
 5. **triangle** - generates volume values distributed over time in a form of triangle.
 6. **sine** - generates signal in a form of sine waveform. It can be used for testing purposes. 
