@@ -15,4 +15,4 @@ and define 50% for the Digital volume using arrow up/down keys on the keyboard:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/am50.png|50]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Default-Meters) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/mpd)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Default-Meters) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Outputs)
