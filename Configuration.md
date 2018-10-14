@@ -1,35 +1,17 @@
 In order to make Audio Player and PeppyMeter work together the following steps should be done:
 
-1. **Create Named Pipe**.
+1. **Configure peppyalsa plugin**.
 2. **Configure Audio Player**.
 3. **Configure PeppyMeter**.
 
-### Create Named Pipe
-The named pipe should be created by running the following commands in the terminal:
-```
-> mkfifo /home/pi/myfifo
-> chmod 666 /home/pi/myfifo
-```
-The folder and fifo name can be different. Just make sure that if you use different name you should define that name in two other places:
-
-1. Player configuration file (mpd.conf in case of mpd player)
-2. PeppyMeter configuration file config.txt (property 'pipe.name')
-
-To make sure that fifo was created successfully run the following command in the terminal:
-```
-> ls -l /home/pi/myfifo
-```
-If the fifo was successfully created you should see the following output:
-```
-prw-r--r-- 1 pi pi 0 May  8 16:38 /home/pi/myfifo
-```
-The character 'p' indicates that this is not the regular file but the named pipe. If the fifo was not created the following message will be displayed:
-```
-ls: cannot access /home/pi/myfifo: No such file or directory
-```
+### Configure peppyalsa plugin
+The details about peppyalsa plugin configuration can be found on its [wiki pages](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration)
 
 ### Configure Audio Player
-There are two ways to make media players output signal to a named pipe: native approach and ALSA File plugin. The best result was achieved by using native approach. Currently only MPD player can be used this way. Some issues were observed while using media players with ALSA File plugin. In this case players output high level volume to the left channel and very low level to the right channel. How to configure each player will be discussed in the corresponding Input chapter.
+The **peppyalsa** plugin should be specified as output device for the audio player. Here is the example for **aplay** player:
+```
+aplay -D peppyalsa audio_file.wav
+```
 
 ### Configure PeppyMeter
 PeppyMeter functionality can be modified by changing properties in the configuration file - config.txt. 
@@ -82,16 +64,13 @@ The data source section of the configuration file has the following properties:
 type = pipe
 polling.interval = 0.01
 pipe.name = /home/pi/myfifo
-pipe.size = 4096
 volume.constant = 80.0
 volume.min = 0.0
 volume.max = 100.0
+volume.max.in.pipe = 100.0
 step = 6
 mono.algorithm = average
 stereo.algorithm = new
-adjust.mpd = 2.5
-adjust.vlc = 35.0
-adjust.mplayer = 4.0
 ```
 The first property '**type**' defines the data source type. There are 6 different data source types:
 
