@@ -12,4 +12,4 @@ output.i2c = False
 ```
 All properties can be set to **True** at the same time. In this case **PeppyMeter** will output signal to all enabled devices.
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Display)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Inputs) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Display)
