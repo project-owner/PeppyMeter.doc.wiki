@@ -25,7 +25,7 @@ step.width.overload = 25
 ```
 The property '**meter.type**' can be either **linear** or **circular**. 
 
-The '**channels**' property equals 2 for stereo signal and 1 for mono.
+The '**channels**' property equals to 2 for stereo signal and 1 for mono.
 
 '**ui.refresh.period**' property defines how often animation thread checks the channel queue for new data. It will update UI only if new value differs from the previous one. For the '**bar**' meter this property equals 60 milliseconds.
 
