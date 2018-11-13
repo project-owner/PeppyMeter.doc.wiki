@@ -10,7 +10,7 @@ for [Peppy Player](https://github.com/project-owner/Peppy.doc/wiki). With minor 
 Here are the key features of the program:
 - Written in Python.
 - Pygame library leveraged for UI purposes.
-- UI is available in two fixed resolutions 480x320 and 320x240 pixels.
+- UI is available in three resolutions 800x480, 480x320 and 320x240 pixels.
 - The input for the program is the data from the named pipe. That signal should be provided by [peppyalsa](https://github.com/project-owner/peppyalsa.doc/wiki) plugin.
 - Supplies 9 default meters out of the box.
 - Allows to add your own meters.
