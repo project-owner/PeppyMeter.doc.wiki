@@ -54,6 +54,11 @@ The 'random' meter is the default one. This meter periodically replaces current 
 The time interval when random meter replaces the current one is defined in the property 
 'random.refresh.interval'. This value should be defined in seconds. The default value is 30 seconds.
 
+The property 'screen.size' defines the meter resolution.
+* small - 320x240 pixels
+* medium - 480x320 pixels
+* large - 800x480 pixels
+
 You can see how each default meter looks like in in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
 
 #### Data Source.
