@@ -16,5 +16,6 @@ Here are the key features of the program:
 - Allows to add your own meters.
 - Open-source. All source files are available on [Github](https://github.com/project-owner/PeppyMeter).
 - Several data sources are available for testing and tuning.
+- Provides four types of output: Display, Serial, I2C and PWM.
 
 [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/How-It-works)
