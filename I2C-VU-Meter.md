@@ -54,4 +54,4 @@ update.period = 0.1
 * **output.size** - number of bits per channel transferred to the I2C VU Meter.
 * **update.period** - defines in seconds how often PeppyMeter will send signal to I2C VU Meter.
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/PWM-VU-Meter)
