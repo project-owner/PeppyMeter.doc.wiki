@@ -27,7 +27,7 @@ gpio.pin.left = 24
 gpio.pin.right = 25
 update.period = 0.1
 ```
-* **frequency** - PWM frequency.
+* **frequency** - PWM frequency in Hz.
 * **gpio.pin.left** - GPIO pin number for the left channel (PWM output).
 * **gpio.pin.right** - GPIO pin number for the right channel (PWM output).
 * **update.period** - defines in seconds how often PeppyMeter will send signal to PWM VU Meter.
