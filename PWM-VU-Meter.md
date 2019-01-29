@@ -12,7 +12,7 @@ The following image shows example of the VU Meter based on gas tubes Nixie IN-9:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/pwm-2.jpg|alt=pwm-2]]
 </p>
 
-Here is the schematic for the tube VU Meter. It's based on the design by Tobias (nixiepeppyATgmail.com)
+Here is the schematic for the tube VU Meter. It's based on the design by Tobias (nixiepeppyATgmail.com). The schematic assumes that the Raspberry Pi should be powered from the GPIO connector. In this case there is no need to connect USB power supply.
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/pwm-3.png|alt=pwm-3]]
