@@ -6,6 +6,7 @@
 * [Installation](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation)
 * [Configuration](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration)
     * [Create Named Pipe](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration#create-named-pipe)
+    * [Configure peppyalsa plugin](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration#configure-peppyalsa-plugin)
     * [Configure Audio Player](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration#configure-audio-player)
     * [Configure PeppyMeter](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration#configure-peppymeter)
 * [Meter Anatomy](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter-Anatomy)
