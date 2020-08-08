@@ -1,8 +1,15 @@
 In order to make Audio Player and PeppyMeter work together the following steps should be done:
 
-1. **Configure peppyalsa plugin**.
-2. **Configure Audio Player**.
-3. **Configure PeppyMeter**.
+1. **Create named pipe**.
+2. **Configure peppyalsa plugin**.
+3. **Configure Audio Player**.
+4. **Configure PeppyMeter**.
+
+### Create named pipe
+To create the named pipe run the following command in the folder /home/pi:
+```
+mkfifo myfifo
+```
 
 ### Configure peppyalsa plugin
 The details about peppyalsa plugin configuration can be found on its [wiki pages](https://github.com/project-owner/peppyalsa.doc/wiki/Configuration)
