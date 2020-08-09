@@ -10,9 +10,8 @@ Let's use '[**bar**](https://github.com/project-owner/PeppyMeter.doc/wiki/Defaul
 [bar]
 meter.type = linear
 channels = 2
-ui.refresh.period = 0.06
+ui.refresh.period = 0.033
 bgr.filename = bar-bgr.png
-fgr.filename = bar-fgr.png
 indicator.filename = bar-indicator.png
 left.x = 130
 left.y = 113
@@ -21,13 +20,13 @@ right.y = 178
 position.regular = 11
 position.overload = 3
 step.width.regular = 19
-step.width.overload = 25 
+step.width.overload = 25  
 ```
 The property '**meter.type**' can be either **linear** or **circular**. 
 
 The '**channels**' property equals to 2 for stereo signal and 1 for mono.
 
-'**ui.refresh.period**' property defines how often animation thread checks the channel queue for new data. It will update UI only if new value differs from the previous one. For the '**bar**' meter this property equals 60 milliseconds.
+'**ui.refresh.period**' property defines how often animation thread checks the channel queue for new data. It will update UI only if new value differs from the previous one.
 
 The filename properties define the filenames for images used in the meter. The foreground image is optional. The following image shows how image layers are combined to display the linear meter.
 <p align="center">
@@ -45,11 +44,11 @@ Let's use '[**vintage**](https://github.com/project-owner/PeppyMeter.doc/wiki/De
 [vintage]
 meter.type = circular
 channels = 2
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = vintage-bgr.png
 fgr.filename = vintage-fgr.png
 indicator.filename = vintage-needle.png
-steps.per.degree = 3
+steps.per.degree = 2
 start.angle = 45
 stop.angle = -45
 distance = 54
