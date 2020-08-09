@@ -1,4 +1,4 @@
-There are 9 default meters available in PeppyMeter out of the box. The meter number ten is the meter called 'random'. It randomly displays one of the nine meters. The rotation interval between random meters can be specified as one of the configuration parameters (random.meter.interval).
+There are 9 default meters available in PeppyMeter out of the box. The meter number ten is the meter called 'random'. It randomly displays one of the nine meters. The rotation interval between random meters can be specified as one of the configuration parameters (random.meter.interval). Here are the images and configuration of the middle size meters (480x320 pixels).
 
 ### Bar
 This is the linear stereo meter. It has the following configuration in the meters.txt:
@@ -6,9 +6,8 @@ This is the linear stereo meter. It has the following configuration in the meter
 [bar]
 meter.type = linear
 channels = 2
-ui.refresh.period = 0.06
+ui.refresh.period = 0.033
 bgr.filename = bar-bgr.png
-fgr.filename = bar-fgr.png
 indicator.filename = bar-indicator.png
 left.x = 130
 left.y = 113
@@ -29,10 +28,11 @@ This is the circular mono meter having the following configuration:
 [blue]
 meter.type = circular
 channels = 1
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = blue-bgr.png
+fgr.filename = blue-fgr.png
 indicator.filename = blue-needle.png
-steps.per.degree = 3
+steps.per.degree = 2
 start.angle = 45
 stop.angle = -45
 distance = 183
@@ -49,11 +49,11 @@ This is the circular stereo meter with the following configuration:
 [vintage]
 meter.type = circular
 channels = 2
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = vintage-bgr.png
 fgr.filename = vintage-fgr.png
 indicator.filename = vintage-needle.png
-steps.per.degree = 3
+steps.per.degree = 2
 start.angle = 45
 stop.angle = -45
 distance = 54
@@ -72,7 +72,7 @@ This is the linear stereo meter which has the following configuration:
 [dash]
 meter.type = linear
 channels = 2
-ui.refresh.period = 0.08
+ui.refresh.period = 0.033
 bgr.filename = dash-bgr.png
 indicator.filename = dash-indicator.png
 left.x = 29
@@ -94,7 +94,7 @@ This is the linear stereo meter with the following configuration:
 [gas]
 meter.type = linear
 channels = 2
-ui.refresh.period = 0.04
+ui.refresh.period = 0.033
 bgr.filename = gas-bgr.png
 indicator.filename = gas-indicator.png
 left.x = 46
@@ -114,10 +114,11 @@ This is the circular mono meter having the following configuration:
 [rainbow]
 meter.type = circular
 channels = 1
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = rainbow-bgr.png
+fgr.filename = rainbow-fgr.png
 indicator.filename = rainbow-needle.png
-steps.per.degree = 3
+steps.per.degree = 2
 start.angle = 39
 stop.angle = -39
 distance = 165
@@ -134,11 +135,11 @@ This is the circular stereo meter which has the following configuration:
 [grunge]
 meter.type = circular
 channels = 2
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = grunge-bgr.png
 fgr.filename = grunge-fgr.png
 indicator.filename = grunge-needle.png
-steps.per.degree = 3
+steps.per.degree = 2
 start.angle = 45
 stop.angle = -45
 distance = 28
@@ -157,7 +158,7 @@ This is the circular mono meter. It has the following configuration:
 [royal]
 meter.type = circular
 channels = 1
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = royal-bgr.png
 fgr.filename = royal-fgr.png
 indicator.filename = royal-needle.png
@@ -167,6 +168,7 @@ stop.angle = -51
 distance = 82
 mono.origin.x = 240
 mono.origin.y = 243
+
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/royal.jpg|alt=royal]]
@@ -178,11 +180,11 @@ This is the circular stereo meter with the following configuration:
 [compass]
 meter.type = circular
 channels = 2
-ui.refresh.period = 0.001
+ui.refresh.period = 0.033
 bgr.filename = compass-bgr.png
 fgr.filename = compass-fgr.png
 indicator.filename = compass-needle.png
-steps.per.degree = 1
+steps.per.degree = 2
 start.angle = 55
 stop.angle = -55
 distance = 0
@@ -200,7 +202,7 @@ This is the default meter specified in the 'current' section of the configuratio
 ```
 [current]
 meter = random
-random.meter.interval = 30
+random.meter.interval = 20
 ```
 The second property (random.meter.interval) defines in seconds how often random meter changes one meter by another.
 <p align="center">
