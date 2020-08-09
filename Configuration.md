@@ -74,7 +74,7 @@ The data source section of the configuration file has the following properties:
 ```
 [data.source]
 type = pipe
-polling.interval = 0.01
+polling.interval = 0.033
 pipe.name = /home/pi/myfifo
 volume.constant = 80.0
 volume.min = 0.0
@@ -83,6 +83,7 @@ volume.max.in.pipe = 100.0
 step = 6
 mono.algorithm = average
 stereo.algorithm = new
+smooth.buffer.size = 4
 ```
 The first property '**type**' defines the data source type. There are 6 different data source types:
 
@@ -102,5 +103,7 @@ The property **polling.interval** defines how often PeppyMeter retrieves data fr
 Using the **volume.constant** property user can define the constant volume level which doesn't change over time. This is very useful for meter adjusting during custom meter development. For example to adjust boundary meter needle positions such values as 0 and 100 can be specified and then corresponding start and stop angles could be defined for that meter.
 
 The properties **volume.min** and **volume.max** define the minimum and maximum boundaries for testing signal. For example if data source type **sine** was selected and boundaries 20 and 80 were specified then the sine signal will change only in these boundaries.
+
+The property **smooth.buffer.size** can be used to increase/decrease the animation smoothness. The default value is 4. Increasing the value will increase the animation smoothness and vice versa.
 
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Installation) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Meter-Anatomy)
