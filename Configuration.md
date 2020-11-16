@@ -43,30 +43,49 @@ output.serial = False
 output.i2c = False
 use.logging = False
 ```
-The 'meter' property defines the current meter name. Only this meter will be displayed in UI. The name can be one of the following:
+The 'meter' property defines the current meter name. Only this meter will be displayed in UI. For the 'small', 'medium' and 'large' meter groups/resolutions the name can be one of the following:
 * bar
+* black-white
 * blue
-* vintage
-* dash
-* rainbow
-* gas
-* grunge
-* royal
+* blue-2
 * compass
+* dash
+* emerald
+* gas
+* gold
+* grunge
+* orange
+* rainbow
+* red
+* royal
+* tube
+* vintage
+* white-red
+* random
+For the 'wide' group the name can be one of these:
+* black-white
+* blue-2
+* emerald
+* gold
+* orange
+* red
+* tube
+* white-red
 * random
 
 The name of any user-defined meter can be defined here as well.
 
 The 'random' meter is the default one. This meter periodically replaces current meter. 
 The time interval when random meter replaces the current one is defined in the property 
-'random.refresh.interval'. This value should be defined in seconds. The default value is 30 seconds.
+'random.refresh.interval'. This value should be defined in seconds. The default value is 20 seconds.
 
 The property 'screen.size' defines the meter resolution.
 * small - 320x240 pixels
 * medium - 480x320 pixels
 * large - 800x480 pixels
+* wide - 1280x400 pixels
 
-You can see how each default meter looks like in in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
+You can see how each default meter looks like in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
 
 #### Data Source.
 
