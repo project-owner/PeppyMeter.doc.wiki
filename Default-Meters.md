@@ -1,4 +1,4 @@
-There are 9 default meters available in PeppyMeter out of the box. The meter number ten is the meter called 'random'. It randomly displays one of the nine meters. The rotation interval between random meters can be specified as one of the configuration parameters (random.meter.interval). Here are the images and configuration of the middle size meters (480x320 pixels).
+There are 17 default meters available in the PeppyMeter out of the box. The 'random' meter displays the meters in a random order. The rotation interval between random meters can be specified as one of the configuration parameters (random.meter.interval). Here are the example images and configuration of the meters from the 'medium' group (480x320 pixels).
 
 ### Bar
 This is the linear stereo meter. It has the following configuration in the meters.txt:
