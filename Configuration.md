@@ -62,6 +62,7 @@ The 'meter' property defines the current meter name. Only this meter will be dis
 * vintage
 * white-red
 * random
+
 For the 'wide' group the name can be one of these:
 * black-white
 * blue-2
