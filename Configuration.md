@@ -118,7 +118,7 @@ The first property '**type**' defines the data source type. There are 6 differen
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/ds.png|alt=ds]]
 </p>
 
-The property **polling.interval** defines how often PeppyMeter retrieves data from the named pipe. The default value is 10 milliseconds. This is pretty reasonable value and probably should never be changed.
+The property **polling.interval** defines how often PeppyMeter retrieves data from the named pipe. The default value is 33 milliseconds. This is pretty reasonable value and probably should never be changed. It's calculated assuming that the frame rate is 30 fps. There is no sense to get the data more often than each frame is displayed in UI.
 
 Using the **volume.constant** property user can define the constant volume level which doesn't change over time. This is very useful for meter adjusting during custom meter development. For example to adjust boundary meter needle positions such values as 0 and 100 can be specified and then corresponding start and stop angles could be defined for that meter.
 
