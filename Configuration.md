@@ -80,6 +80,13 @@ The 'random' meter is the default one. This meter periodically replaces current 
 The time interval when random meter replaces the current one is defined in the property 
 'random.refresh.interval'. This value should be defined in seconds. The default value is 20 seconds.
 
+The meters to display can be also specified as a comma separated names. For example:
+```
+[current]
+meter = blue, vintage
+```
+In this case only the specified meters will be displayed. The meters will be displayed in the defined order.
+
 The property 'screen.size' defines the meter resolution.
 * small - 320x240 pixels
 * medium - 480x320 pixels
