@@ -17,6 +17,9 @@ position.regular = 11
 position.overload = 3
 step.width.regular = 19
 step.width.overload = 25
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/bar.jpg|alt=bar]]
@@ -38,6 +41,9 @@ stop.angle = -45
 distance = 183
 mono.origin.x = 238
 mono.origin.y = 380
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/blue.jpg|alt=blue]]
@@ -61,6 +67,9 @@ left.origin.x = 129
 left.origin.y = 217
 right.origin.x = 349
 right.origin.y = 217
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/vintage.jpg|alt=vintage]]
@@ -83,6 +92,9 @@ position.regular = 9
 position.overload = 4
 step.width.regular = 34
 step.width.overload = 34
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/dash.jpg|alt=dash]]
@@ -103,6 +115,9 @@ right.x = 46
 right.y = 169       
 position.regular = 69
 step.width.regular = 6
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/gas.jpg|alt=gas]]
@@ -124,6 +139,9 @@ stop.angle = -39
 distance = 165
 mono.origin.x = 242
 mono.origin.y = 364
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/rainbow.jpg|alt=rainbow]]
@@ -147,6 +165,9 @@ left.origin.x = 125
 left.origin.y = 195
 right.origin.x = 357
 right.origin.y = 195
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/grunge.jpg|alt=grunge]]
@@ -168,7 +189,9 @@ stop.angle = -51
 distance = 82
 mono.origin.x = 240
 mono.origin.y = 243
-
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/royal.jpg|alt=royal]]
@@ -192,6 +215,9 @@ left.origin.x = 128
 left.origin.y = 162
 right.origin.x = 351
 right.origin.y = 162
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/compass.jpg|alt=compass]]
