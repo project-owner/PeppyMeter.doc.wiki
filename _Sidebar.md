@@ -30,6 +30,7 @@
     * [Serial VU Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Serial-Vu-Meter)
     * [I2C VU Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-VU-Meter)
     * [PWM VU Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/PWM-VU-Meter)
+    * [Web Server](https://github.com/project-owner/PeppyMeter.doc/wiki/Web-Server)
 * [Adding Your Own Meter](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
     * [Choose Meter Type](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#choose-meter-type)
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#prepare-images)
