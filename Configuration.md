@@ -25,9 +25,13 @@ PeppyMeter functionality can be modified by changing properties in the configura
 This file is located in PeppyMeter root folder. It has four sections:
 
 1. **Current**. The properties in this section define the current meter and random meter update interval. Can be modified by user.
-2. **Data Source**. The properties in this section define the data source settings. Can be modified by user.
+2. **SDL Environment**. These properties define SDL environment variables.
 3. **Serial** interface configuration parameters.
 4. **I2C** configuration parameters.
+5. **PWM** configuration parameters.
+6. **HTTP** source parameters.
+7. **Web Server** parameters.
+8. **Data Source**. The properties in this section define the data source settings.
 
 #### Current.
 
@@ -36,14 +40,19 @@ Here are the default properties in the current section:
 [current]
 meter = random
 random.meter.interval = 20
-screen.size = medium
-player = vlc
+meter.size = medium
+screen.width =
+screen.height =
+exit.on.touch = False
 output.display = True
 output.serial = False
 output.i2c = False
+output.pwm = False
+output.http = False
 use.logging = False
+frame.rate = 30
 ```
-The 'meter' property defines the current meter name. Only this meter will be displayed in UI. For the 'small', 'medium' and 'large' meter groups/resolutions the name can be one of the following:
+The 'meter' property defines the current meter name. Only this meter will be displayed in UI. For the 'small', 'medium' and 'large' meter size the name can be one of the following:
 * bar
 * black-white
 * blue
@@ -74,7 +83,7 @@ For the 'wide' group the name can be one of these:
 * white-red
 * random
 
-The name of any user-defined meter can be defined here as well.
+The name of any user-defined meter can be defined here as well. In this case the PeppyMeter will use files from the folder with the same name.
 
 The 'random' meter is the default one. This meter periodically replaces current meter. 
 The time interval when random meter replaces the current one is defined in the property 
@@ -95,6 +104,10 @@ The property 'screen.size' defines the meter resolution.
 
 You can see how each default meter looks like in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
 
+If the property **exit.on.touch** is **True** the touch on screen or mouse click will cause exit from the PeppyMeter.
+
+The properties **screen.width** and **screen.height** can be used to embed PeppyMeter into larger screens.
+
 #### Data Source.
 
 The data source section of the configuration file has the following properties:
@@ -112,7 +125,7 @@ mono.algorithm = average
 stereo.algorithm = new
 smooth.buffer.size = 4
 ```
-The first property '**type**' defines the data source type. There are 6 different data source types:
+The first property '**type**' defines the data source type. There are seven different data source types:
 
 1. **pipe** - named pipe/fifo data source. The name of the pipe can be defined using property **pipe.name**.
 2. **constant** - provides the fixed volume value which can be defined in another property of this section - **constant.current**. This data source is very useful for meters' calibration/tuning. There is no need to switch on audio player in this case. The data will be generated internally.
@@ -120,6 +133,7 @@ The first property '**type**' defines the data source type. There are 6 differen
 4. **saw** - generates volume values as the saw waveform.
 5. **triangle** - generates volume values distributed over time in a form of triangle.
 6. **sine** - generates signal in a form of sine waveform. It can be used for testing purposes. 
+7. **http** - get volume data from HTTP requests sent to the Tornado web server started by PeppyMeter.
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/ds.png|alt=ds]]
