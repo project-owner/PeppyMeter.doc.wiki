@@ -4,6 +4,12 @@ The PeppyMeter can send signal with volume data to Web Servers using HTTP reques
 target.url = http://localhost:8000/vumeter
 update.period = 0.033
 ```
+The HTTP output should be enabled:
+```
+[current]
+...
+output.http = True
+```
 The PeppyMeter sends volume data in Json format:
 ```
 {
