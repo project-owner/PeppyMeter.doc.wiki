@@ -40,4 +40,4 @@ type = noise
 ```
 To modify the animation speed two parameters can be changed - '**ui.refresh.period**' and '**steps.per.degree**'. The minimum value for the later is 1. The minimum value for the former is 0.001 (1 millisecond).
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/PWM-VU-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Start-&-Stop)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Web-Server) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Start-&-Stop)
