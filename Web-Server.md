@@ -18,6 +18,6 @@ One PeppyMeter (source) running on one machine can send volume data to another P
 ...
 output.display = False
 ```
-The target should have Web Server installed. The installation process described [here](https://github.com/project-owner/PeppyMeter.doc/wiki/Inputs).
+The target should have Web Server installed. The installation process was described [here](https://github.com/project-owner/PeppyMeter.doc/wiki/Inputs).
 
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/PWM-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
