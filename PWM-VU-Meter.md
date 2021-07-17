@@ -32,4 +32,4 @@ update.period = 0.1
 * **gpio.pin.right** - GPIO pin number for the right channel (PWM output).
 * **update.period** - defines in seconds how often PeppyMeter will send signal to PWM VU Meter.
 
-[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter)
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/I2C-Vu-Meter) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Web-Server)
