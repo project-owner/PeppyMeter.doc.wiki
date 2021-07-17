@@ -20,7 +20,10 @@ right.y = 178
 position.regular = 11
 position.overload = 3
 step.width.regular = 19
-step.width.overload = 25  
+step.width.overload = 25
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 The property '**meter.type**' can be either **linear** or **circular**. 
 
@@ -56,6 +59,9 @@ left.origin.x = 129
 left.origin.y = 217
 right.origin.x = 349
 right.origin.y = 217
+meter.x = 0
+meter.y = 0
+screen.bgr =
 ```
 Such properties as '**meter.type**', '**channels**', '**ui.refresh.period**' and '**filename**' have the same meaning as corresponding properties for the linear meters. The image below shows how image layers are combined to display the circular meter.
 <p align="center">
