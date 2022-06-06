@@ -8,7 +8,7 @@ cannot open pipe
 ``` 
 The meter UI still will be displayed but it will always show volume level '0'. If this happens you should fix the problem with pipe and restart PeppyMeter.
 
-If everyting is OK you should be able to see UI with the animated meter reflecting the changing volume level.
+If everything is OK you should be able to see UI with the animated meter reflecting the changing volume level.
 
 To stop the PeppyMeter either press Ctrl-C on the keyboard or close the window where program is running.
 
