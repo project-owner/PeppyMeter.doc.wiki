@@ -3,7 +3,7 @@ There are several ways to make inter-process communication. One of the easiest w
 PeppyMeter leverages named pipes for receiving volume signal from the audio player. The communication over named pipe doesn't need any additional library. That makes PeppyMeter a simple and slim application. [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) ALSA plugin should be installed to make PeppyMeter functional. That plugin outputs volume level signal to the named pipe. PeppyMeter reads that signal from another end of the named pipe.
 
 <p align="center">
-[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/how.jpg|alt=how]]
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/how.png|alt=how]]
 </p>
 
 The image below shows the data flow in PeppyMeter.
