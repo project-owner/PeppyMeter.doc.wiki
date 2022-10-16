@@ -11,15 +11,15 @@ for [Peppy Player](https://github.com/project-owner/Peppy.doc/wiki). With minor 
 </p>
 
 <p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meters-5.jpg|alt=meters-5]]
+</p>
+
+<p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meters-3.jpg|alt=meters-3]]
 </p>
 
 <p align="center">
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meters-4.jpg|alt=meters-4]]
-</p>
-
-<p align="center">
-[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meters-5.jpg|alt=meters-5]]
 </p>
 
 ### Key Features
