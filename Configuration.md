@@ -70,6 +70,10 @@ The 'meter' property defines the current meter name. Only this meter will be dis
 * tube
 * vintage
 * white-red
+* vertical-linear
+* vertical-circular
+* big-bang
+* ring
 * random
 
 For the 'wide' group the name can be one of these:
