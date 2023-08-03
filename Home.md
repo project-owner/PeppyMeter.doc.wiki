@@ -32,7 +32,7 @@ Here are the key features of the program:
 - Pygame library leveraged for UI purposes.
 - UI is available in four resolutions 320x240, 480x320, 800x480 and 1280x400 pixels.
 - The input for the program is the data from the named pipe. That signal should be provided by the [peppyalsa](https://github.com/project-owner/peppyalsa.doc/wiki) plugin.
-- Supplies 21 default meters for the resolutions 320x240, 480x320 and 800x480.
+- Supplies 25 default meters for the resolutions 320x240, 480x320 and 800x480.
 - Supplies 8 default meters for the resolution 1280x400.
 - Allows to add your own meters.
 - Open-source. All source files are available on [Github](https://github.com/project-owner/PeppyMeter).
