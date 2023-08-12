@@ -41,6 +41,26 @@ The following image explains the meaning of the coordinate and size properties:
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/linear.jpg|alt=linear]]
 </p>
 
+The optional **direction** property defines an indicator movement direction. The direction **left-right** will be used by default if the **direction** property was not defined. The following image illustrates all supported directions:
+<p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/direction.jpg|alt=directions]]
+</p>
+
+The optional properties **flip.left.x** and **flip.right.x** can be used to flip left and right indicator images respectively:
+<p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/flip.jpg|alt=flip]]
+</p>
+
+The property **indicator.type** can be used for a single linear indicator types. **single** is the only supported type at the moment:
+<p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/type-single.jpg|alt=type-single]]
+</p>
+
+When a meter is used as a part of a larger screen then such properties as **meter.x** and **meter.y** should be used to place a meter in a specific location. The property **screen.bgr** defines a background image of a larger screen:
+<p align="center">
+[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/meter-xy.jpg|alt=meter-xy]]
+</p>
+
 ### Circular Meters
 Let's use '[**vintage**](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters#vintage)' meter to demonstrate the configuration settings of the circular meters. Here is the excerpt from the configuration file **meters.txt** showing the properties of the '**vintage**' meter:
 ```
