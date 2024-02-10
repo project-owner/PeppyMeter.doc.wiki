@@ -40,7 +40,8 @@ Here are the default properties in the current section:
 [current]
 meter = random
 random.meter.interval = 20
-meter.size = medium
+base.folder =
+meter.folder = 480x320
 screen.width =
 screen.height =
 exit.on.touch = False
@@ -100,11 +101,15 @@ meter = blue, vintage
 ```
 In this case only the specified meters will be displayed. The meters will be displayed in the defined order.
 
-The property 'screen.size' defines the meter resolution.
-* small - 320x240 pixels
-* medium - 480x320 pixels
-* large - 800x480 pixels
-* wide - 1280x400 pixels
+The property 'base.folder' defines the the base folder name where all meters have been stored.
+The property 'meter.folder' defines the the meter folder name which will be used. There is a naming convention for the meter folder names:
+* The meter folder name should start from the meter reolution e.g. 480x320
+* Any arbitrary text can be added after the resolution part.
+
+Here are the meter folder name examples:
+* 480x320
+* 480x320new_version
+* 480x320-new-version
 
 You can see how each default meter looks like in the [Default Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Default%20Meters) chapter
 
