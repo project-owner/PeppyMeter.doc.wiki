@@ -102,7 +102,8 @@ meter = blue, vintage
 In this case only the specified meters will be displayed. The meters will be displayed in the defined order.
 
 The property 'base.folder' defines the the base folder name where all meters have been stored.
-The property 'meter.folder' defines the the meter folder name which will be used. There is a naming convention for the meter folder names:
+
+The property 'meter.folder' defines the meter folder name which will be used. There is a naming convention for the meter folder names:
 * The meter folder name should start from the meter reolution e.g. 480x320
 * Any arbitrary text can be added after the resolution part.
 
