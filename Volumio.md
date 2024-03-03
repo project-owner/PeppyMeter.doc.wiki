@@ -1,0 +1,24 @@
+The PeppyMeter screensaver plugin for Volumio was developed by Volumio forum user **2aCD**. More details about the plgin can be found in the corresponding [Volumio forum thread](https://community.volumio.com/t/project-with-peppymeter-screensaver-plugin-for-volumio-v2-9xx-and-3-0xx-buster/45862/2).
+
+The PeppyMeter Screensaver Volumio plugin can be installed by following these steps:
+* Download the [plugin file](https://github.com/2aCD-creator/volumio-plugins/raw/gh-pages/plugins/volumio/armhf/user_interface/peppy_screensaver/peppy_screensaver_1.4.0.zip)
+* Unpack on your computer
+* Transfer the entire unpacked folder (peppy_screensaver) using SSH or FTP to **/home/volumio**
+* Connect via SSH to volumio and run the following commands:
+```
+cd /home/volumio/peppy_screensaver
+volumio plugin install
+```
+* Reboot
+
+Here are the custom meters created by Grzegorz Pietrzak (user Gelo5 on Volumio forum) for different resolutions:
+
+| Resolution | File Name |
+|:-----------|:----------|
+|800x480|[Gelo5_800x480 (29skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_800x480.29skins.zip)|
+|1024x600|[Gelo5_1024x600 (35skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1024x600.35skins.zip)|
+|1280x400|[Gelo5_1280x400 (77skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1280x400.77skins.zip)|
+|1280x800|[Gelo5_1280x800 (69skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1280x800.69skins.zip)|
+|1480x320|[Gelo5_1480x320 (68skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1480x320.68skins.zip)|
+|1920x515|[Gelo5_1920x515 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x515.99skins.zip)|
+|1920x1080|[Gelo5_1920x1080 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x1080.99skins.zip)|
