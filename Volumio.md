@@ -11,7 +11,7 @@ volumio plugin install
 ```
 * Reboot
 
-Here are the custom meters created by Grzegorz Pietrzak (user Gelo5 on Volumio forum) for different resolutions:
+Here are the custom meters created by **Grzegorz Pietrzak** (user **Gelo5** on Volumio forum) for different resolutions:
 
 | Resolution | File Name |
 |:-----------|:----------|
