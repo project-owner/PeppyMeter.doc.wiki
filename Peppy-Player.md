@@ -1,0 +1,1 @@
+PeppyMeter was originally developed as a [screensaver for the Peppy Player](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter). The whole functionality available in the standalone version of the PeppyMeter is also available in the VU Meter screensaver of the Peppy Player.
