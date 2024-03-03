@@ -1,0 +1,1 @@
+PeppyMeter can be used in any audio player which supports Python and Pygame.
