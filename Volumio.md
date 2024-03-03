@@ -1,4 +1,4 @@
-The PeppyMeter screensaver plugin for Volumio was developed by Volumio forum user **2aCD**. More details about the plgin can be found in the corresponding [Volumio forum thread](https://community.volumio.com/t/project-with-peppymeter-screensaver-plugin-for-volumio-v2-9xx-and-3-0xx-buster/45862/2).
+The PeppyMeter screensaver plugin for Volumio was developed by Volumio forum user **2aCD**. More details about the plugin can be found in the corresponding [Volumio forum thread](https://community.volumio.com/t/project-with-peppymeter-screensaver-plugin-for-volumio-v2-9xx-and-3-0xx-buster/45862/2).
 
 The PeppyMeter Screensaver Volumio plugin can be installed by following these steps:
 * Download the [plugin file](https://github.com/2aCD-creator/volumio-plugins/tree/gh-pages/plugins/volumio/armhf/user_interface/peppy_screensaver)
