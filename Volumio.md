@@ -28,3 +28,5 @@ Here are the examples of the meters in the resolution 1280x400:
 <p align="left">
 [[https://raw.githubusercontent.com/project-owner/PeppyMeter.doc/master/Volumio/1280x400.jpg|alt=1280x400]]
 </p>
+
+[<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Peppy-Player) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Start-&-Stop)
