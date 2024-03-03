@@ -36,4 +36,7 @@
     * [Prepare Images](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#prepare-images)
     * [Configure Meters](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#configure-meter)
     * [Tuning](https://github.com/project-owner/PeppyMeter.doc/wiki/Adding-Your-Own-Meter#tuning)
+* [PeppyMeter in Audio Players](https://github.com/project-owner/PeppyMeter.doc/wiki/PeppyMeter-in-Audio-Players)
+    * [Peppy Player](https://github.com/project-owner/PeppyMeter.doc/wiki/Peppy-Player)
+    * [Volumio](https://github.com/project-owner/PeppyMeter.doc/wiki/Volumio)
 * [Start & Stop](https://github.com/project-owner/PeppyMeter.doc/wiki/Start-&-Stop)
