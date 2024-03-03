@@ -22,3 +22,9 @@ Here are the custom meters created by Grzegorz Pietrzak (user Gelo5 on Volumio f
 |1480x320|[Gelo5_1480x320 (68skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1480x320.68skins.zip)|
 |1920x515|[Gelo5_1920x515 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x515.99skins.zip)|
 |1920x1080|[Gelo5_1920x1080 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x1080.99skins.zip)|
+
+Here are the examples of the meters in the resolution 1280x400:
+
+<p align="left">
+[[https://raw.githubusercontent.com/project-owner/PeppyMeter.doc/master/Volumio/1280x400.jpg|alt=1280x400]]
+</p>
