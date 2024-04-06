@@ -45,12 +45,15 @@ meter.folder = 480x320
 screen.width =
 screen.height =
 exit.on.touch = False
+stop.display.on.touch = False
 output.display = True
 output.serial = False
 output.i2c = False
 output.pwm = False
 output.http = False
 use.logging = False
+use.cache = True
+cache.size = 20
 frame.rate = 30
 ```
 The 'meter' property defines the current meter name. Only this meter will be displayed in UI. For the 'small', 'medium' and 'large' meter size the name can be one of the following:
