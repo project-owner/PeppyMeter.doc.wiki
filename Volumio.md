@@ -22,7 +22,7 @@ Here are the custom meters created by **Grzegorz Pietrzak** (user **Gelo5** on V
 |1480x320|[Gelo5_1480x320 (68skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1480x320.68skins.zip)|
 |1920x480|[Gelo5_1920x480 (13skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x480.13skins.zip)|
 |1920x515|[Gelo5_1920x515 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x515.99skins.zip)|
-|1920x1080|[Gelo5_1920x1080 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x1080.99skins.zip)|
+|1920x1080|[Gelo5_1920x1080 (115skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x1080.115skins.zip)|
 
 Here are the examples of the meters in the resolution 1280x400:
 
