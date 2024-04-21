@@ -19,7 +19,7 @@ Here are the custom meters created by **Grzegorz Pietrzak** (user **Gelo5** on V
 |1024x600|[Gelo5_1024x600 (35skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1024x600.35skins.zip)|
 |1280x400|[Gelo5_1280x400 (110skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1280x400.110skins.zip)|
 |1280x800|[Gelo5_1280x800 (69skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1280x800.69skins.zip)|
-|1480x320|[Gelo5_1480x320 (68skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1480x320.68skins.zip)|
+|1480x320|[Gelo5_1480x320 (91skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1480x320.91skins.zip)|
 |1920x480|[Gelo5_1920x480 (13skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x480.13skins.zip)|
 |1920x515|[Gelo5_1920x515 (99skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x515.99skins.zip)|
 |1920x1080|[Gelo5_1920x1080 (115skins).zip](https://github.com/project-owner/PeppyMeter.doc/releases/download/2024.03.02/Gelo5_1920x1080.115skins.zip)|
