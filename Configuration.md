@@ -22,7 +22,7 @@ aplay -D peppyalsa audio_file.wav
 
 ### Configure PeppyMeter
 PeppyMeter functionality can be modified by changing properties in the configuration file - config.txt. 
-This file is located in PeppyMeter root folder. It has four sections:
+This file is located in PeppyMeter root folder. It has the following sections:
 
 1. **Current**. The properties in this section define the current meter and random meter update interval. Can be modified by user.
 2. **SDL Environment**. These properties define SDL environment variables.
@@ -133,6 +133,8 @@ volume.constant = 80.0
 volume.min = 0.0
 volume.max = 100.0
 volume.max.in.pipe = 100.0
+volume.gain.db = 0
+volume.gain.db.source =
 step = 6
 mono.algorithm = average
 stereo.algorithm = new
@@ -157,6 +159,12 @@ The property **polling.interval** defines how often PeppyMeter retrieves data fr
 Using the **volume.constant** property user can define the constant volume level which doesn't change over time. This is very useful for meter adjusting during custom meter development. For example to adjust boundary meter needle positions such values as 0 and 100 can be specified and then corresponding start and stop angles could be defined for that meter.
 
 The properties **volume.min** and **volume.max** define the minimum and maximum boundaries for testing signal. For example if data source type **sine** was selected and boundaries 20 and 80 were specified then the sine signal will change only in these boundaries.
+
+The property **volume.gain.db** defines a fixed gain in decibels applied to the signal levels from the data source. It changes the meter deflection only, not the audio output. Positive values increase the deflection, which is useful for quiet or ReplayGain-normalized material, negative values decrease it. Any float value can be specified. The default value is 0 which leaves the levels unchanged. Levels exceeding the meter maximum are clamped, so the needle stays at the full scale position.
+
+The property **volume.gain.db.source** defines the path to a file containing a gain value in decibels. This value is re-read on each polling interval and applied in addition to volume.gain.db, so it can change while PeppyMeter is running. This allows an external application to make the meter follow the current volume level, for example when the volume is applied by the DAC hardware and the levels in the pipe don't reflect it. The default value is empty which disables this feature and keeps existing configuration files working unchanged.
+
+The file defined in the property **volume.gain.db.source** is a plain text file containing a single decimal number, for example -6.0, using the same scale as **volume.gain.db**. PeppyMeter only reads it, the providing application overwrites it when the value changes. If the file is missing, empty or cannot be parsed the value 0 is used. **To avoid wearing out the flash memory of an SD card, the application should write only when the value actually changes, and the file should be placed in a tmpfs such as /tmp or /run.**
 
 The property **smooth.buffer.size** can be used to increase/decrease the animation smoothness. The default value is 4. Increasing the value will increase the animation smoothness and vice versa.
 
