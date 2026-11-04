@@ -135,6 +135,7 @@ volume.max = 100.0
 volume.max.in.pipe = 100.0
 volume.gain.db = 0
 volume.gain.db.source =
+volume.curve = 0
 step = 6
 mono.algorithm = average
 stereo.algorithm = new
@@ -165,6 +166,8 @@ The property **volume.gain.db** defines a fixed gain in decibels applied to the 
 The property **volume.gain.db.source** defines the path to a file containing a gain value in decibels. This value is re-read on each polling interval and applied in addition to volume.gain.db, so it can change while PeppyMeter is running. This allows an external application to make the meter follow the current volume level, for example when the volume is applied by the DAC hardware and the levels in the pipe don't reflect it. The default value is empty which disables this feature and keeps existing configuration files working unchanged.
 
 The file defined in the property **volume.gain.db.source** is a plain text file containing a single decimal number, for example -6.0, using the same scale as **volume.gain.db**. PeppyMeter only reads it, the providing application overwrites it when the value changes. If the file is missing, empty or cannot be parsed the value 0 is used. **To avoid wearing out the flash memory of an SD card, the application should write only when the value actually changes, and the file should be placed in a tmpfs such as /tmp or /run.**
+
+The property **volume.curve** defines a logarithmic response curve applied to the signal levels from the data source, after the gain defined by **volume.gain.db** and **volume.gain.db.source**. The data source provides linear levels, so quiet passages hardly move the meter: a signal at -20 dB gives only 10% of the meter deflection. The curve makes the meter more sensitive to low levels while the minimum and maximum positions stay the same. The default value is 0, which keeps the levels linear. Higher values give more deflection to quiet signals, for example a signal at -20 dB gives about 28% deflection with the value 9, 40% with 30 and 52% with 100. The part of the scale given to the loud passages is reduced accordingly. Values between 10 and 30 are a good starting point.
 
 The property **smooth.buffer.size** can be used to increase/decrease the animation smoothness. The default value is 4. Increasing the value will increase the animation smoothness and vice versa.
 
