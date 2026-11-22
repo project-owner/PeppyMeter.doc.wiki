@@ -97,4 +97,33 @@ Rotating images with anti-aliasing is very expensive operation on low resources 
 [[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/angles.png|alt=angles]]
 </p>
 
+### Text Readouts
+Any meter can display two values as text: the value read from the file defined by the property **volume.text.source**, and the value read from the file defined by the property **text.source**, both in the data source section of the file **config.txt**. Each readout is enabled by its own properties in the meter section of the file **meters.txt**, with the prefix **volume.text** or **text**. Both readouts have the same properties, so each one can use its own font, for example a 7-segment font for the volume and a more readable font for the track:
+
+```
+volume.text.center.x = 919
+volume.text.center.y = 508
+volume.text.font = DSEG7Classic-Regular.ttf
+volume.text.font.size = 100
+volume.text.color = 120,165,255
+volume.text.format = {:!>3.0f}
+volume.text.format.text = {:!>3}
+text.center.x = 440
+text.center.y = 160
+text.font = DejaVuSans.ttf
+text.font.size = 48
+text.color = 230,230,230
+text.max.width = 600
+```
+
+The properties **center.x** and **center.y** define the center of the text, relative to **meter.x** and **meter.y**. They are required, a meter without them is displayed as before. All other properties are optional.
+
+The property font defines a TrueType font file, a relative path is resolved in the meter folder. If it's empty the default Pygame font is used. The property **font.size** defines the font size, the default value is 48. The property **color** defines the text color as red, green and blue values, the default value is 255,255,255 (white).
+
+The property **max.width** defines the maximum width of the text in pixels. A longer text is cut and ends with an ellipsis (…). The default value is 0 (no limit).
+
+The property **format** defines a Python format string used when the value is a number. It's empty by default: the value is shown as it is. The property **format.text** defines a format string for any other value, the default value is {}. In the example above the volume and the mute marker -- are both right-aligned on 3 digit cells of the 7-segment font DSEG7, where the character ! is a blank cell, so the number doesn't move around its center.
+
+The text is drawn between the background and the foreground images, like the needles: it should be placed where the foreground image is transparent. It is redrawn only when its value changes or when a needle update overlaps it.
+
 [<<Previous](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/PeppyMeter.doc/wiki/Default-Meters)
