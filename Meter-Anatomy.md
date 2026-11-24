@@ -122,6 +122,8 @@ The property font defines a TrueType font file, a relative path is resolved in t
 
 The property **max.width** defines the maximum width of the text in pixels. A longer text is cut and ends with an ellipsis (…). The default value is 0 (no limit).
 
+A value can hold several lines: each newline in the source file starts a new line. The lines are stacked and centered as a block on **center.x** and **center.y**, and each line is cut at **max.width** on its own.
+
 The property **format** defines a Python format string used when the value is a number. It's empty by default: the value is shown as it is. The property **format.text** defines a format string for any other value, the default value is {}. In the example above the volume and the mute marker -- are both right-aligned on 3 digit cells of the 7-segment font DSEG7, where the character ! is a blank cell, so the number doesn't move around its center.
 
 The text is drawn between the background and the foreground images, like the needles: it should be placed where the foreground image is transparent. It is redrawn only when its value changes or when a needle update overlaps it.
